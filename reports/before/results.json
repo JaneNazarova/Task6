@@ -1,0 +1,47 @@
+[
+  {
+    "name": "black",
+    "command": "python -m black --check --diff src tests",
+    "exit_code": 123
+  },
+  {
+    "name": "flake8",
+    "command": "python -m flake8 src --extend-ignore=CCR001",
+    "exit_code": 1
+  },
+  {
+    "name": "complexity",
+    "command": "python -m flake8 src --select=CCR001 --max-cognitive-complexity=7",
+    "exit_code": 1
+  },
+  {
+    "name": "pyrefly",
+    "command": "python -m pyrefly check",
+    "exit_code": 1
+  },
+  {
+    "name": "vulture",
+    "command": "python -m vulture src",
+    "exit_code": 3
+  },
+  {
+    "name": "bandit",
+    "command": "python -m bandit -r src",
+    "exit_code": 1
+  },
+  {
+    "name": "pytest",
+    "command": "python -m pytest -q",
+    "exit_code": 2
+  },
+  {
+    "name": "vulture-tests",
+    "command": "python -m vulture tests",
+    "exit_code": 3
+  },
+  {
+    "name": "bandit-tests",
+    "command": "python -m bandit -r tests",
+    "exit_code": 1
+  }
+]

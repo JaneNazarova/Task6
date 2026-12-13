@@ -1,0 +1,30 @@
+[
+  {
+    "check": "black",
+    "exit_code": 0
+  },
+  {
+    "check": "flake8",
+    "exit_code": 0
+  },
+  {
+    "check": "cognitive complexity",
+    "exit_code": 0
+  },
+  {
+    "check": "pyrefly",
+    "exit_code": 0
+  },
+  {
+    "check": "vulture",
+    "exit_code": 0
+  },
+  {
+    "check": "bandit",
+    "exit_code": 0
+  },
+  {
+    "check": "pytest",
+    "exit_code": 0
+  }
+]
